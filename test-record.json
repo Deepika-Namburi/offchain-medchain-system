@@ -1,0 +1,17 @@
+{
+  "patientId": "P001",
+  "patientName": "John Doe",
+  "diagnosis": "Annual Physical Examination",
+  "doctor": "Dr. Sarah Johnson",
+  "date": "2025-09-25",
+  "vitals": {
+    "bloodPressure": "120/80 mmHg",
+    "heartRate": "72 bpm",
+    "temperature": "98.6°F",
+    "weight": "165 lbs"
+  },
+  "notes": "Patient is in excellent health. All vital signs within normal range.",
+  "prescriptions": ["Daily multivitamin", "Annual follow-up recommended"],
+  "allergies": "None known",
+  "confidentialData": "This is sensitive medical information that will be encrypted off-chain"
+}
